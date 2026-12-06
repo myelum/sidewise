@@ -1,6 +1,9 @@
-# Sidewise
+# Sidewise (Archived)
 
-Sidewise compares two folders or two files. It is built from its own crates in this repository. They began as the compare engine of [Navo](https://github.com/trykA123/navo) and were imported with their history.
+> [!IMPORTANT]
+> **This repository is archived.** Active development of Sidewise (`sidewise-*` and `navo-compare-*` crates) has moved back into the [Navo](https://github.com/myelum/navo) monorepo. Please open issues, pull requests, and follow releases at **https://github.com/myelum/navo**.
+
+Sidewise compares two folders or two files. It is built from its own crates in this repository. They began as the compare engine of [Navo](https://github.com/myelum/navo) and were imported with their history.
 
 Status: alpha pre-release 0.1.0-alpha.5. Windows only. It compares folders, files and Git revisions (local or from a public `https://` address), can copy changes between the two sides with Undo, and never leaves a half-written file. See [Copy and Undo](#copy-and-undo).
 
